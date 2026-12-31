@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the preprint."
+title: "An Ambulance Stretcher Mount That Adapts to Potholes and Speed Humps Using LiDAR and Front-Axle Sensing: Design and Simulation Study"
+type: article
+authors:
+  - family-names: Kadu
+    given-names: Aryan Ajay
+    orcid: "https://orcid.org/0009-0006-7868-3974"
+    affiliation: "Indian Institute of Technology Patna"
+date-released: 2026-12-31
+url: "https://aryanjaykadu.github.io/adaptive-ambulance-stretcher-mount/"
