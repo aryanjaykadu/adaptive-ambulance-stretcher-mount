@@ -15,7 +15,7 @@ A stretcher mount whose damper is set for each pothole, bump or hump before it r
 **Limits:** this is a design and simulation study. The LiDAR is simulated, no hardware has been built, and it must not be used with patients.
 
 ## Cite
-> A. A. Kadu, "An Ambulance Stretcher Mount That Adapts to Potholes and Speed Humps Using LiDAR and Front-Axle Sensing: Design and Simulation Study," preprint, Dec. 31, 2026. Available: https://aryanjaykadu.github.io/adaptive-ambulance-stretcher-mount/
+> A. A. Kadu, "An Ambulance Stretcher Mount That Adapts to Potholes and Speed Humps Using LiDAR and Front-Axle Sensing: Design and Simulation Study," Zenodo preprint, Dec. 31, 2026, doi: [10.5281/zenodo.25833108](https://doi.org/10.5281/zenodo.25833108)
 
 ## Copyright
 © 2026 Aryan Ajay Kadu. All rights reserved, except the patient figure and images showing it, which are derived from BodyParts3D, © The Database Center for Life Science, under CC BY-SA 2.1 Japan. See [COPYRIGHT.md](COPYRIGHT.md). Data sources are cited in the paper.
